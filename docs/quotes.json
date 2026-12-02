@@ -1,6 +1,6 @@
 {
- "updated_at_ist": "2026-12-02 15:35:30 IST",
- "updated_ts": 1796205930,
+ "updated_at_ist": "2026-12-02 15:37:24 IST",
+ "updated_ts": 1796206044,
  "quotes": [
   {
    "name": "Reliance Industries",
@@ -13,7 +13,7 @@
    "low": 1340.0,
    "prev_close": 1369.1,
    "volume": 16130968,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "HDFC Bank",
@@ -26,7 +26,7 @@
    "low": 850.1,
    "prev_close": 868.05,
    "volume": 21823030,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "ICICI Bank",
@@ -39,7 +39,7 @@
    "low": 1633.1,
    "prev_close": 1646.0,
    "volume": 12882904,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "Infosys",
@@ -52,7 +52,7 @@
    "low": 1144.5,
    "prev_close": 1176.7,
    "volume": 7394170,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "TCS",
@@ -65,7 +65,7 @@
    "low": 2512.3,
    "prev_close": 2625.1,
    "volume": 3528576,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "Bharti Airtel",
@@ -78,7 +78,7 @@
    "low": 2046.2,
    "prev_close": 2097.4,
    "volume": 8106283,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "Larsen & Toubro",
@@ -91,7 +91,7 @@
    "low": 4098.0,
    "prev_close": 4132.4,
    "volume": 2060646,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "ITC",
@@ -104,7 +104,7 @@
    "low": 301.8,
    "prev_close": 308.25,
    "volume": 12430230,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "State Bank of India",
@@ -117,7 +117,7 @@
    "low": 1121.8,
    "prev_close": 1135.7,
    "volume": 8462900,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   },
   {
    "name": "Kotak Mahindra Bank",
@@ -130,7 +130,7 @@
    "low": 513.45,
    "prev_close": 519.7,
    "volume": 15271556,
-   "feed_time": "02-Dec-2026 15:34:58"
+   "feed_time": "02-Dec-2026 15:36:58"
   }
  ]
 }
