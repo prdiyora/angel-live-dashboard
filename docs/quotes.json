@@ -1,84 +1,84 @@
 {
- "updated_at_ist": "2026-12-10 11:35:49 IST",
- "updated_ts": 1796882749,
+ "updated_at_ist": "2026-12-10 11:37:43 IST",
+ "updated_ts": 1796882863,
  "quotes": [
   {
    "name": "Reliance Industries",
    "symbol": "RELIANCE-EQ",
-   "ltp": 1304.1,
-   "change": -20.8,
-   "pct": -1.57,
+   "ltp": 1304.0,
+   "change": -20.9,
+   "pct": -1.58,
    "open": 1320.6,
    "high": 1323.5,
    "low": 1304.0,
    "prev_close": 1324.9,
-   "volume": 4989060,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 5022692,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "HDFC Bank",
    "symbol": "HDFCBANK-EQ",
-   "ltp": 861.85,
-   "change": -4.65,
-   "pct": -0.54,
+   "ltp": 861.65,
+   "change": -4.85,
+   "pct": -0.56,
    "open": 859.3,
    "high": 869.05,
    "low": 859.3,
    "prev_close": 866.5,
-   "volume": 7301228,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 7345463,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "ICICI Bank",
    "symbol": "ICICIBANK-EQ",
-   "ltp": 1665.8,
-   "change": 0.5,
-   "pct": 0.03,
+   "ltp": 1666.3,
+   "change": 1.0,
+   "pct": 0.06,
    "open": 1663.9,
    "high": 1678.0,
    "low": 1661.1,
    "prev_close": 1665.3,
-   "volume": 2433584,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 2463796,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "Infosys",
    "symbol": "INFY-EQ",
-   "ltp": 1231.3,
-   "change": -21.5,
-   "pct": -1.72,
+   "ltp": 1231.4,
+   "change": -21.4,
+   "pct": -1.71,
    "open": 1238.9,
    "high": 1238.9,
    "low": 1222.2,
    "prev_close": 1252.8,
-   "volume": 3838506,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 3854599,
+   "feed_time": "10-Dec-2026 11:37:42"
   },
   {
    "name": "TCS",
    "symbol": "TCS-EQ",
-   "ltp": 2687.9,
-   "change": -5.1,
+   "ltp": 2688.0,
+   "change": -5.0,
    "pct": -0.19,
    "open": 2673.1,
-   "high": 2689.0,
+   "high": 2690.0,
    "low": 2630.2,
    "prev_close": 2693.0,
-   "volume": 1512208,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 1531611,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "Bharti Airtel",
    "symbol": "BHARTIARTL-EQ",
-   "ltp": 2006.4,
-   "change": -24.5,
-   "pct": -1.21,
+   "ltp": 2005.8,
+   "change": -25.1,
+   "pct": -1.24,
    "open": 2022.0,
    "high": 2038.0,
    "low": 1993.8,
    "prev_close": 2030.9,
-   "volume": 4184597,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 4202784,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "Larsen & Toubro",
@@ -90,47 +90,47 @@
    "high": 4154.9,
    "low": 4115.0,
    "prev_close": 4137.5,
-   "volume": 365856,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 368238,
+   "feed_time": "10-Dec-2026 11:37:42"
   },
   {
    "name": "ITC",
    "symbol": "ITC-EQ",
-   "ltp": 303.2,
-   "change": 2.7,
-   "pct": 0.9,
+   "ltp": 303.0,
+   "change": 2.5,
+   "pct": 0.83,
    "open": 300.0,
    "high": 303.2,
    "low": 299.25,
    "prev_close": 300.5,
-   "volume": 3100762,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 3127134,
+   "feed_time": "10-Dec-2026 11:37:42"
   },
   {
    "name": "State Bank of India",
    "symbol": "SBIN-EQ",
-   "ltp": 1140.7,
-   "change": 8.2,
-   "pct": 0.72,
+   "ltp": 1141.0,
+   "change": 8.5,
+   "pct": 0.75,
    "open": 1130.0,
    "high": 1142.9,
    "low": 1127.0,
    "prev_close": 1132.5,
-   "volume": 3762495,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 3787531,
+   "feed_time": "10-Dec-2026 11:37:43"
   },
   {
    "name": "Kotak Mahindra Bank",
    "symbol": "KOTAKBANK-EQ",
-   "ltp": 513.05,
-   "change": -5.65,
-   "pct": -1.09,
+   "ltp": 513.5,
+   "change": -5.2,
+   "pct": -1.0,
    "open": 516.15,
    "high": 518.5,
    "low": 511.6,
    "prev_close": 518.7,
-   "volume": 2803797,
-   "feed_time": "10-Dec-2026 11:35:48"
+   "volume": 2917212,
+   "feed_time": "10-Dec-2026 11:37:43"
   }
  ]
 }
