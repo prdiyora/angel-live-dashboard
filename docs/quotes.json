@@ -1,6 +1,6 @@
 {
- "updated_at_ist": "2026-12-15 04:03:18 IST",
- "updated_ts": 1797287598,
+ "updated_at_ist": "2026-12-15 04:05:13 IST",
+ "updated_ts": 1797287713,
  "quotes": [
   {
    "name": "Reliance Industries",
@@ -26,7 +26,7 @@
    "low": 865.05,
    "prev_close": 867.65,
    "volume": 14578449,
-   "feed_time": "14-Dec-2026 16:08:10"
+   "feed_time": "15-Dec-2026 04:05:12"
   },
   {
    "name": "ICICI Bank",
@@ -39,7 +39,7 @@
    "low": 1663.6,
    "prev_close": 1674.0,
    "volume": 6989563,
-   "feed_time": "14-Dec-2026 16:08:10"
+   "feed_time": "15-Dec-2026 04:05:12"
   },
   {
    "name": "Infosys",
@@ -52,7 +52,7 @@
    "low": 1179.4,
    "prev_close": 1204.0,
    "volume": 13591758,
-   "feed_time": "14-Dec-2026 16:08:10"
+   "feed_time": "15-Dec-2026 04:05:12"
   },
   {
    "name": "TCS",
@@ -78,7 +78,7 @@
    "low": 1993.3,
    "prev_close": 2024.0,
    "volume": 3050770,
-   "feed_time": "14-Dec-2026 16:08:10"
+   "feed_time": "15-Dec-2026 04:05:12"
   },
   {
    "name": "Larsen & Toubro",
@@ -104,7 +104,7 @@
    "low": 299.1,
    "prev_close": 305.5,
    "volume": 11094716,
-   "feed_time": "14-Dec-2026 16:08:10"
+   "feed_time": "15-Dec-2026 04:05:12"
   },
   {
    "name": "State Bank of India",
