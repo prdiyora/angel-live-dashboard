@@ -1,6 +1,6 @@
 {
- "updated_at_ist": "2026-12-16 09:10:56 IST",
- "updated_ts": 1797392456,
+ "updated_at_ist": "2026-12-16 09:12:51 IST",
+ "updated_ts": 1797392571,
  "quotes": [
   {
    "name": "Reliance Industries",
@@ -13,7 +13,7 @@
    "low": 1268.5,
    "prev_close": 1271.0,
    "volume": 57161,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "HDFC Bank",
@@ -26,7 +26,7 @@
    "low": 869.3,
    "prev_close": 874.2,
    "volume": 566730,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "ICICI Bank",
@@ -39,7 +39,7 @@
    "low": 1654.6,
    "prev_close": 1667.5,
    "volume": 394600,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "Infosys",
@@ -52,7 +52,7 @@
    "low": 1155.5,
    "prev_close": 1164.1,
    "volume": 63362,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "TCS",
@@ -65,7 +65,7 @@
    "low": 2610.0,
    "prev_close": 2630.0,
    "volume": 19071,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "Bharti Airtel",
@@ -78,7 +78,7 @@
    "low": 2004.6,
    "prev_close": 2021.2,
    "volume": 87291,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "Larsen & Toubro",
@@ -91,7 +91,7 @@
    "low": 4265.9,
    "prev_close": 4261.0,
    "volume": 10883,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "ITC",
@@ -104,7 +104,7 @@
    "low": 297.0,
    "prev_close": 299.1,
    "volume": 90405,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "State Bank of India",
@@ -117,7 +117,7 @@
    "low": 1112.0,
    "prev_close": 1119.4,
    "volume": 67293,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   },
   {
    "name": "Kotak Mahindra Bank",
@@ -130,7 +130,7 @@
    "low": 516.3,
    "prev_close": 516.2,
    "volume": 143167,
-   "feed_time": "16-Dec-2026 09:10:10"
+   "feed_time": "16-Dec-2026 09:12:10"
   }
  ]
 }
