@@ -1,6 +1,6 @@
 {
- "updated_at_ist": "2026-12-29 06:54:07 IST",
- "updated_ts": 1798507447,
+ "updated_at_ist": "2026-12-29 06:56:01 IST",
+ "updated_ts": 1798507561,
  "quotes": [
   {
    "name": "Reliance Industries",
@@ -13,7 +13,7 @@
    "low": 1220.1,
    "prev_close": 1228.8,
    "volume": 7298496,
-   "feed_time": "29-Dec-2026 06:47:18"
+   "feed_time": "29-Dec-2026 06:55:07"
   },
   {
    "name": "HDFC Bank",
@@ -26,7 +26,7 @@
    "low": 851.1,
    "prev_close": 859.8,
    "volume": 15191390,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:06"
   },
   {
    "name": "ICICI Bank",
@@ -39,7 +39,7 @@
    "low": 1621.3,
    "prev_close": 1630.0,
    "volume": 5451873,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:06"
   },
   {
    "name": "Infosys",
@@ -52,7 +52,7 @@
    "low": 1081.5,
    "prev_close": 1083.5,
    "volume": 3898791,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:06"
   },
   {
    "name": "TCS",
@@ -65,7 +65,7 @@
    "low": 2448.0,
    "prev_close": 2474.9,
    "volume": 1247707,
-   "feed_time": "29-Dec-2026 06:47:18"
+   "feed_time": "29-Dec-2026 06:55:07"
   },
   {
    "name": "Bharti Airtel",
@@ -78,7 +78,7 @@
    "low": 1931.9,
    "prev_close": 1940.0,
    "volume": 3325061,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:06"
   },
   {
    "name": "Larsen & Toubro",
@@ -91,7 +91,7 @@
    "low": 4191.4,
    "prev_close": 4220.0,
    "volume": 1423559,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:07"
   },
   {
    "name": "ITC",
@@ -104,7 +104,7 @@
    "low": 293.95,
    "prev_close": 296.5,
    "volume": 30423744,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:06"
   },
   {
    "name": "State Bank of India",
@@ -117,7 +117,7 @@
    "low": 1083.0,
    "prev_close": 1092.0,
    "volume": 6094242,
-   "feed_time": "29-Dec-2026 06:47:18"
+   "feed_time": "29-Dec-2026 06:55:07"
   },
   {
    "name": "Kotak Mahindra Bank",
@@ -130,7 +130,7 @@
    "low": 506.45,
    "prev_close": 510.0,
    "volume": 7214503,
-   "feed_time": "29-Dec-2026 06:47:17"
+   "feed_time": "29-Dec-2026 06:55:07"
   }
  ]
 }
